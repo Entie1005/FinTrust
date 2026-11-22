@@ -1,0 +1,104 @@
+Gia den ngay: 2018-03-19
+thiet bi: cpu | mo hinh: xgb | ky han: [3, 7, 15, 30] | so seed: 10
+
+======================================================================
+XGB | KY HAN 3 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.484 test 0.398
+    seed 0: ACC orig 0.478 | Consis TB 0.688 | ty le doan 'tang' 0.48  (30s)
+    seed 1: ACC orig 0.442 | Consis TB 0.681 | ty le doan 'tang' 0.48  (33s)
+    seed 2: ACC orig 0.469 | Consis TB 0.684 | ty le doan 'tang' 0.49  (37s)
+    seed 3: ACC orig 0.487 | Consis TB 0.662 | ty le doan 'tang' 0.43  (40s)
+    seed 4: ACC orig 0.504 | Consis TB 0.664 | ty le doan 'tang' 0.43  (44s)
+    seed 5: ACC orig 0.513 | Consis TB 0.679 | ty le doan 'tang' 0.42  (47s)
+    seed 6: ACC orig 0.496 | Consis TB 0.673 | ty le doan 'tang' 0.48  (50s)
+    seed 7: ACC orig 0.442 | Consis TB 0.653 | ty le doan 'tang' 0.48  (54s)
+    seed 8: ACC orig 0.460 | Consis TB 0.666 | ty le doan 'tang' 0.48  (57s)
+    seed 9: ACC orig 0.460 | Consis TB 0.679 | ty le doan 'tang' 0.51  (61s)
+
+[XGB] ky han 3 ngay    (10 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.475+-0.023  0.394+-0.019 -0.064+-0.041             -
+add     0.488+-0.031  0.483+-0.030  0.013+-0.062  0.639+-0.030
+neg     0.528+-0.019  0.544+-0.023  0.086+-0.039  0.097+-0.014
+sym     0.476+-0.023  0.395+-0.019 -0.063+-0.041  0.997+-0.006
+tra     0.473+-0.024  0.388+-0.020 -0.070+-0.042  0.958+-0.018
+Consis trung binh 4 phep: 0.673   (*tinh tren tat ca 113 van ban)
+ACC orig 0.475 (tot nhat trong cac seed 0.513) | doan lop da so 0.602 | hieu -0.127
+Giao dich: Buy-all -0.074/-0.016 | orig -0.103/-0.023 | add 0.486/0.108 | neg 0.135/0.030 | sym -0.100/-0.022 | tra 0.047/0.010
+
+======================================================================
+XGB | KY HAN 7 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.478 test 0.504
+    seed 0: ACC orig 0.558 | Consis TB 0.681 | ty le doan 'tang' 0.43  (26s)
+    seed 1: ACC orig 0.522 | Consis TB 0.706 | ty le doan 'tang' 0.50  (28s)
+    seed 2: ACC orig 0.513 | Consis TB 0.699 | ty le doan 'tang' 0.55  (30s)
+    seed 3: ACC orig 0.513 | Consis TB 0.684 | ty le doan 'tang' 0.51  (32s)
+    seed 4: ACC orig 0.566 | Consis TB 0.688 | ty le doan 'tang' 0.48  (34s)
+    seed 5: ACC orig 0.487 | Consis TB 0.692 | ty le doan 'tang' 0.47  (36s)
+    seed 6: ACC orig 0.487 | Consis TB 0.692 | ty le doan 'tang' 0.45  (39s)
+    seed 7: ACC orig 0.487 | Consis TB 0.690 | ty le doan 'tang' 0.45  (41s)
+    seed 8: ACC orig 0.451 | Consis TB 0.686 | ty le doan 'tang' 0.45  (43s)
+    seed 9: ACC orig 0.496 | Consis TB 0.706 | ty le doan 'tang' 0.48  (45s)
+
+[XGB] ky han 7 ngay    (10 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.508+-0.033  0.498+-0.040  0.016+-0.066             -
+add     0.483+-0.029  0.550+-0.028 -0.038+-0.061  0.690+-0.033
+neg     0.473+-0.037  0.409+-0.052 -0.058+-0.076  0.110+-0.023
+sym     0.508+-0.033  0.498+-0.040  0.016+-0.066  1.000+-0.000
+tra     0.506+-0.032  0.498+-0.040  0.013+-0.065  0.970+-0.016
+Consis trung binh 4 phep: 0.692   (*tinh tren tat ca 113 van ban)
+ACC orig 0.508 (tot nhat trong cac seed 0.566) | doan lop da so 0.504 | hieu +0.004
+Giao dich: Buy-all 0.152/0.023 | orig 0.724/0.112 | add 0.190/0.029 | neg 1.024/0.159 | sym 0.724/0.112 | tra 0.753/0.116
+
+======================================================================
+XGB | KY HAN 15 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.507 test 0.549
+    seed 0: ACC orig 0.584 | Consis TB 0.677 | ty le doan 'tang' 0.52  (27s)
+    seed 1: ACC orig 0.584 | Consis TB 0.690 | ty le doan 'tang' 0.59  (29s)
+    seed 2: ACC orig 0.611 | Consis TB 0.688 | ty le doan 'tang' 0.53  (31s)
+    seed 3: ACC orig 0.575 | Consis TB 0.677 | ty le doan 'tang' 0.53  (33s)
+    seed 4: ACC orig 0.513 | Consis TB 0.681 | ty le doan 'tang' 0.56  (35s)
+    seed 5: ACC orig 0.531 | Consis TB 0.684 | ty le doan 'tang' 0.54  (37s)
+    seed 6: ACC orig 0.558 | Consis TB 0.673 | ty le doan 'tang' 0.55  (39s)
+    seed 7: ACC orig 0.522 | Consis TB 0.684 | ty le doan 'tang' 0.51  (41s)
+    seed 8: ACC orig 0.566 | Consis TB 0.675 | ty le doan 'tang' 0.54  (43s)
+    seed 9: ACC orig 0.531 | Consis TB 0.673 | ty le doan 'tang' 0.54  (45s)
+
+[XGB] ky han 15 ngay    (10 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.558+-0.030  0.594+-0.029  0.108+-0.061             -
+add     0.560+-0.036  0.594+-0.031  0.115+-0.075  0.682+-0.038
+neg     0.445+-0.036  0.435+-0.051 -0.104+-0.076  0.081+-0.036
+sym     0.555+-0.034  0.590+-0.034  0.103+-0.067  0.994+-0.006
+tra     0.560+-0.035  0.603+-0.033  0.110+-0.070  0.964+-0.015
+Consis trung binh 4 phep: 0.680   (*tinh tren tat ca 113 van ban)
+ACC orig 0.558 (tot nhat trong cac seed 0.611) | doan lop da so 0.549 | hieu +0.009
+Giao dich: Buy-all 1.379/0.141 | orig 0.873/0.089 | add 1.303/0.134 | neg 0.918/0.094 | sym 0.838/0.086 | tra 0.902/0.092
+
+======================================================================
+XGB | KY HAN 30 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.579 test 0.619
+    seed 0: ACC orig 0.558 | Consis TB 0.706 | ty le doan 'tang' 0.78  (26s)
+    seed 1: ACC orig 0.531 | Consis TB 0.686 | ty le doan 'tang' 0.68  (29s)
+    seed 2: ACC orig 0.602 | Consis TB 0.697 | ty le doan 'tang' 0.73  (31s)
+    seed 3: ACC orig 0.549 | Consis TB 0.695 | ty le doan 'tang' 0.73  (33s)
+    seed 4: ACC orig 0.496 | Consis TB 0.692 | ty le doan 'tang' 0.73  (35s)
+    seed 5: ACC orig 0.531 | Consis TB 0.697 | ty le doan 'tang' 0.73  (37s)
+    seed 6: ACC orig 0.628 | Consis TB 0.708 | ty le doan 'tang' 0.71  (40s)
+    seed 7: ACC orig 0.558 | Consis TB 0.692 | ty le doan 'tang' 0.71  (42s)
+    seed 8: ACC orig 0.513 | Consis TB 0.695 | ty le doan 'tang' 0.66  (45s)
+    seed 9: ACC orig 0.566 | Consis TB 0.686 | ty le doan 'tang' 0.70  (48s)
+
+[XGB] ky han 30 ngay    (10 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.553+-0.038  0.666+-0.030  0.002+-0.086             -
+add     0.594+-0.020  0.715+-0.017  0.056+-0.045  0.752+-0.025
+neg     0.441+-0.028  0.510+-0.020  0.007+-0.061  0.072+-0.021
+sym     0.553+-0.038  0.665+-0.032  0.002+-0.086  0.998+-0.004
+tra     0.555+-0.035  0.673+-0.031 -0.007+-0.075  0.959+-0.013
+Consis trung binh 4 phep: 0.695   (*tinh tren tat ca 113 van ban)
+ACC orig 0.553 (tot nhat trong cac seed 0.628) | doan lop da so 0.619 | hieu -0.066
+Giao dich: Buy-all 3.300/0.271 | orig 1.657/0.133 | add 2.815/0.229 | neg 1.889/0.152 | sym 1.688/0.135 | tra 1.787/0.143
+
+==============================================================================
+TONG HOP (trung binh cac ky han da chay; +FinTrust = TB 4 bo bien doi)
+==============================================================================
+Mo hinh        ACC     +FT      F1     +FT     MCC     +FT   |  Consis:   Add    Neg    Sym    Tra    TB
+XGB          0.523   0.512   0.538   0.534   0.016   0.011   |            0.691  0.090  0.997  0.963  0.685

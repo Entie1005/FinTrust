@@ -1,0 +1,51 @@
+Gia den ngay: 2018-03-19
+thiet bi: cpu | mo hinh: html | ky han: [3] | so seed: 2
+
+======================================================================
+HTML | KY HAN 3 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.484 test 0.398
+    encoder: 64/84795 cau moi
+    encoder: 3264/84795 cau moi
+    encoder: 6464/84795 cau moi
+    encoder: 9664/84795 cau moi
+    encoder: 12864/84795 cau moi
+    encoder: 16064/84795 cau moi
+    encoder: 19264/84795 cau moi
+    encoder: 22464/84795 cau moi
+    encoder: 25664/84795 cau moi
+    encoder: 28864/84795 cau moi
+    encoder: 32064/84795 cau moi
+    encoder: 35264/84795 cau moi
+    encoder: 38464/84795 cau moi
+    encoder: 41664/84795 cau moi
+    encoder: 44864/84795 cau moi
+    encoder: 48064/84795 cau moi
+    encoder: 51264/84795 cau moi
+    encoder: 54464/84795 cau moi
+    encoder: 57664/84795 cau moi
+    encoder: 60864/84795 cau moi
+    encoder: 64064/84795 cau moi
+    encoder: 67264/84795 cau moi
+    encoder: 70464/84795 cau moi
+    encoder: 73664/84795 cau moi
+    encoder: 76864/84795 cau moi
+    encoder: 80064/84795 cau moi
+    encoder: 83264/84795 cau moi
+    seed 0: ACC orig 0.531 | Consis TB 0.695 | ty le doan 'tang' 0.44  (3101s)
+    seed 1: ACC orig 0.451 | Consis TB 0.721 | ty le doan 'tang' 0.75  (3121s)
+
+[HTML] ky han 3 ngay    (2 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.491+-0.040  0.483+-0.040  0.023+-0.017             -
+add     0.518+-0.040  0.566+-0.021  0.154+-0.004  0.832+-0.018
+neg     0.478+-0.009  0.551+-0.051 -0.081+-0.034  0.217+-0.040
+sym     0.531+-0.009  0.500+-0.074  0.093+-0.075  0.845+-0.013
+tra     0.500+-0.040  0.495+-0.025  0.041+-0.027  0.938+-0.018
+Consis trung binh 4 phep: 0.708   (*tinh tren tat ca 113 van ban)
+ACC orig 0.491 (tot nhat trong cac seed 0.531) | doan lop da so 0.602 | hieu -0.111
+Giao dich: Buy-all -0.074/-0.016 | orig -0.027/-0.006 | add 0.464/0.102 | neg 0.464/0.102 | sym 0.404/0.089 | tra 0.130/0.028
+
+==============================================================================
+TONG HOP (trung binh cac ky han da chay; +FinTrust = TB 4 bo bien doi)
+==============================================================================
+Mo hinh        ACC     +FT      F1     +FT     MCC     +FT   |  Consis:   Add    Neg    Sym    Tra    TB
+HTML         0.491   0.507   0.483   0.528   0.023   0.052   |            0.832  0.217  0.845  0.938  0.708

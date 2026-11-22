@@ -1,0 +1,25 @@
+Gia den ngay: 2018-03-19
+thiet bi: cpu | mo hinh: event | ky han: [3] | so seed: 2
+  [Event] bo rut su kien: spacy
+
+======================================================================
+EVENT | KY HAN 3 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.484 test 0.398
+    seed 0: ACC orig 0.584 | Consis TB 0.717 | ty le doan 'tang' 0.07  (81s)
+    seed 1: ACC orig 0.425 | Consis TB 0.699 | ty le doan 'tang' 0.90  (146s)
+
+[EVENT] ky han 3 ngay    (2 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.504+-0.080  0.336+-0.222  0.005+-0.018             -
+add     0.500+-0.075  0.328+-0.217 -0.020+-0.019  0.960+-0.031
+neg     0.509+-0.102  0.440+-0.310  0.030+-0.058  0.058+-0.031
+sym     0.549+-0.080  0.393+-0.201  0.178+-0.012  0.903+-0.018
+tra     0.496+-0.053  0.359+-0.224  0.024+-0.110  0.912+-0.018
+Consis trung binh 4 phep: 0.708   (*tinh tren tat ca 113 van ban)
+ACC orig 0.504 (tot nhat trong cac seed 0.584) | doan lop da so 0.602 | hieu -0.097
+Giao dich: Buy-all -0.074/-0.016 | orig 0.133/0.029 | add 0.074/0.016 | neg 0.025/0.005 | sym 0.183/0.040 | tra -0.068/-0.015
+
+==============================================================================
+TONG HOP (trung binh cac ky han da chay; +FinTrust = TB 4 bo bien doi)
+==============================================================================
+Mo hinh        ACC     +FT      F1     +FT     MCC     +FT   |  Consis:   Add    Neg    Sym    Tra    TB
+EVENT        0.504   0.513   0.336   0.380   0.005   0.053   |            0.960  0.058  0.903  0.912  0.708

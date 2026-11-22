@@ -1,0 +1,24 @@
+Gia den ngay: 2018-03-19
+thiet bi: cpu | mo hinh: mdrm | ky han: [3] | so seed: 2
+
+======================================================================
+MDRM | KY HAN 3 NGAY | train 337 val 49 test 113/113 | ti le tang train 0.484 test 0.398
+    seed 0: ACC orig 0.522 | Consis TB 0.741 | ty le doan 'tang' 0.59  (179s)
+    seed 1: ACC orig 0.575 | Consis TB 0.719 | ty le doan 'tang' 0.43  (423s)
+
+[MDRM] ky han 3 ngay    (2 seed)
+bo               ACC            F1           MCC       Consis*
+orig    0.549+-0.027  0.504+-0.014  0.106+-0.021             -
+add     0.531+-0.018  0.478+-0.026  0.066+-0.003  0.982+-0.009
+neg     0.456+-0.040  0.493+-0.072 -0.084+-0.051  0.049+-0.004
+sym     0.540+-0.027  0.489+-0.016  0.084+-0.021  0.982+-0.009
+tra     0.527+-0.040  0.489+-0.026  0.065+-0.068  0.907+-0.040
+Consis trung binh 4 phep: 0.730   (*tinh tren tat ca 113 van ban)
+ACC orig 0.549 (tot nhat trong cac seed 0.575) | doan lop da so 0.602 | hieu -0.053
+Giao dich: Buy-all -0.074/-0.016 | orig 0.389/0.086 | add 0.306/0.068 | neg 0.484/0.107 | sym 0.507/0.112 | tra 0.566/0.127
+
+==============================================================================
+TONG HOP (trung binh cac ky han da chay; +FinTrust = TB 4 bo bien doi)
+==============================================================================
+Mo hinh        ACC     +FT      F1     +FT     MCC     +FT   |  Consis:   Add    Neg    Sym    Tra    TB
+MDRM         0.549   0.513   0.504   0.487   0.106   0.033   |            0.982  0.049  0.982  0.907  0.730
