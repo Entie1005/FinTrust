@@ -1,0 +1,69 @@
+Gia den ngay: 2018-03-19
+NASDAQ: 188 van ban, 84604 dong. Dong bi luat Negation thay: 97 luat goc 45101 (53.3%) | 80 luat sach 36090 (42.7%)
+  [Event] bo rut su kien: spacy
+  [event] 3d seed 0: ACC 0.622 | Consis neg 0.218 negc 0.181 sym 0.755 add 1.000 | doan tang 0.69
+  [event] 3d seed 1: ACC 0.559 | Consis neg 0.202 negc 0.160 sym 0.755 add 1.000 | doan tang 0.58
+  [event] 3d seed 2: ACC 0.468 | Consis neg 0.154 negc 0.138 sym 0.819 add 1.000 | doan tang 0.30
+
+[EVENT] NASDAQ, ky han 3 ngay: 188 van ban, ti le tang 0.553, lop da so 0.553
+  ACC 0.550+-0.063 (hieu so voi lop da so -0.004) | MCC 0.100+-0.100
+  Consis: neg(97 luat) 0.191+-0.027 | neg(80 luat sach) 0.160+-0.017 | sym 0.777+-0.030 | add 1.000+-0.000
+
+  [event] 30d seed 0: ACC 0.585 | Consis neg 0.149 negc 0.133 sym 0.793 add 1.000 | doan tang 0.78
+  [event] 30d seed 1: ACC 0.553 | Consis neg 0.074 negc 0.090 sym 0.894 add 1.000 | doan tang 0.88
+  [event] 30d seed 2: ACC 0.617 | Consis neg 0.128 negc 0.074 sym 0.862 add 1.000 | doan tang 0.87
+
+[EVENT] NASDAQ, ky han 30 ngay: 188 van ban, ti le tang 0.585, lop da so 0.585
+  ACC 0.585+-0.026 (hieu so voi lop da so +0.000) | MCC 0.073+-0.083
+  Consis: neg(97 luat) 0.117+-0.031 | neg(80 luat sach) 0.099+-0.025 | sym 0.849+-0.042 | add 1.000+-0.000
+
+  [mdrm] 3d seed 0: ACC 0.548 | Consis neg 0.027 negc 0.005 sym 0.989 add 1.000 | doan tang 0.47
+  [mdrm] 3d seed 1: ACC 0.585 | Consis neg 0.069 negc 0.090 sym 0.984 add 1.000 | doan tang 0.61
+  [mdrm] 3d seed 2: ACC 0.612 | Consis neg 0.043 negc 0.043 sym 0.973 add 1.000 | doan tang 0.63
+
+[MDRM] NASDAQ, ky han 3 ngay: 188 van ban, ti le tang 0.553, lop da so 0.553
+  ACC 0.582+-0.026 (hieu so voi lop da so +0.028) | MCC 0.153+-0.041
+  Consis: neg(97 luat) 0.046+-0.018 | neg(80 luat sach) 0.046+-0.035 | sym 0.982+-0.007 | add 1.000+-0.000
+
+  [mdrm] 30d seed 0: ACC 0.590 | Consis neg 0.005 negc 0.005 sym 1.000 add 1.000 | doan tang 0.99
+  [mdrm] 30d seed 1: ACC 0.590 | Consis neg 0.016 negc 0.000 sym 0.995 add 1.000 | doan tang 0.94
+  [mdrm] 30d seed 2: ACC 0.585 | Consis neg 0.000 negc 0.000 sym 1.000 add 1.000 | doan tang 1.00
+
+[MDRM] NASDAQ, ky han 30 ngay: 188 van ban, ti le tang 0.585, lop da so 0.585
+  ACC 0.589+-0.003 (hieu so voi lop da so +0.004) | MCC 0.051+-0.037
+  Consis: neg(97 luat) 0.007+-0.007 | neg(80 luat sach) 0.002+-0.003 | sym 0.998+-0.003 | add 1.000+-0.000
+
+    encoder: 64/56363 cau moi
+    encoder: 3264/56363 cau moi
+    encoder: 6464/56363 cau moi
+    encoder: 9664/56363 cau moi
+    encoder: 12864/56363 cau moi
+    encoder: 16064/56363 cau moi
+    encoder: 19264/56363 cau moi
+    encoder: 22464/56363 cau moi
+    encoder: 25664/56363 cau moi
+    encoder: 28864/56363 cau moi
+    encoder: 32064/56363 cau moi
+    encoder: 35264/56363 cau moi
+    encoder: 38464/56363 cau moi
+    encoder: 41664/56363 cau moi
+    encoder: 44864/56363 cau moi
+    encoder: 48064/56363 cau moi
+    encoder: 51264/56363 cau moi
+    encoder: 54464/56363 cau moi
+  [html] 3d seed 0: ACC 0.543 | Consis neg 0.074 negc 0.074 sym 0.894 add 1.000 | doan tang 0.67
+  [html] 3d seed 1: ACC 0.559 | Consis neg 0.378 negc 0.362 sym 0.457 add 1.000 | doan tang 0.97
+  [html] 3d seed 2: ACC 0.585 | Consis neg 0.191 negc 0.186 sym 0.771 add 1.000 | doan tang 0.54
+
+[HTML] NASDAQ, ky han 3 ngay: 188 van ban, ti le tang 0.553, lop da so 0.553
+  ACC 0.562+-0.018 (hieu so voi lop da so +0.009) | MCC 0.089+-0.052
+  Consis: neg(97 luat) 0.215+-0.125 | neg(80 luat sach) 0.207+-0.118 | sym 0.707+-0.184 | add 1.000+-0.000
+
+  [html] 30d seed 0: ACC 0.580 | Consis neg 0.011 negc 0.005 sym 0.989 add 1.000 | doan tang 0.95
+  [html] 30d seed 1: ACC 0.580 | Consis neg 0.016 negc 0.016 sym 0.968 add 1.000 | doan tang 0.93
+  [html] 30d seed 2: ACC 0.601 | Consis neg 0.021 negc 0.021 sym 0.968 add 1.000 | doan tang 0.98
+
+[HTML] NASDAQ, ky han 30 ngay: 188 van ban, ti le tang 0.585, lop da so 0.585
+  ACC 0.587+-0.010 (hieu so voi lop da so +0.002) | MCC 0.063+-0.062
+  Consis: neg(97 luat) 0.016+-0.004 | neg(80 luat sach) 0.014+-0.007 | sym 0.975+-0.010 | add 1.000+-0.000
+

@@ -1,0 +1,17 @@
+Gia den ngay: 2018-03-19
+  [Event] bo rut su kien: spacy
+
+==============================================================================
+EVENT | ky han 3 ngay | train 337 (chua tang cuong), 3 seed
+  goc              ACC 0.516+-0.065 MCC 0.018+-0.061 | Consis add 0.873 neg 0.195 negc 0.186 negB 0.174 sym 0.773 tra 0.799 | TB4 0.660 (224s)
+  +negc            ACC 0.475+-0.061 MCC -0.086+-0.095 | Consis add 0.855 neg 0.245 negc 0.248 negB 0.248 sym 0.782 tra 0.805 | TB4 0.672 (465s)
+  +sym+negc+add    ACC 0.522+-0.031 MCC 0.008+-0.044 | Consis add 0.870 neg 0.322 negc 0.345 negB 0.336 sym 0.779 tra 0.761 | TB4 0.683 (942s)
+  +negA(giu-ra B)  ACC 0.466+-0.027 MCC 0.003+-0.093 | Consis add 0.847 neg 0.271 negc 0.263 negB 0.218 sym 0.714 tra 0.764 | TB4 0.649 (326s)
+
+==============================================================================
+TONG HOP (trung binh cac ky han) - TB4 = trung binh Consis add/neg/sym/tra (dinh nghia bai bao)
+[EVENT]  cau hinh            ACC     MCC    add    neg   negc   negB    sym    tra    TB4
+        goc               0.516   0.018  0.873  0.195  0.186  0.174  0.773  0.799  0.660
+        +negc             0.475  -0.086  0.855  0.245  0.248  0.248  0.782  0.805  0.672
+        +sym+negc+add     0.522   0.008  0.870  0.322  0.345  0.336  0.779  0.761  0.683
+        +negA(giu-ra B)   0.466   0.003  0.847  0.271  0.263  0.218  0.714  0.764  0.649

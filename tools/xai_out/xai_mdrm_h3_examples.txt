@@ -1,0 +1,18 @@
+# van ban 0
+-0.009	BI_THAY	Segment operating profit was slightly lower this year after adjusting for the large gain we recognized last year when we obtained a controll
+-0.009	BI_THAY	We explained the reasons for the changes we expect for 2017 in the bullets on the chart
++0.007	       	And we returned about $3.1 billion in cash to stockholders, or 72% of free cash flow, fairly evenly divided between dividends and share repu
++0.007	BI_THAY	Let's begin with chart 3 and an overview of our results
+-0.007	BI_THAY	Turning to chart 11, we show the changes in our segment operating profit outlook for the year
+# van ban 1
+-0.011	BI_THAY	Segment profitability in the quarter increased $33 million over the prior year, driven by the lapping of last year’s warranty expense, favor
+-0.009	BI_THAY	In the segment operating income in the third quarter decreased $7 million, driven by an unfavorable price-to-commodity relationship as we di
+-0.009	BI_THAY	Segment profitability declined in the third quarter by $1 million, driven by reduced volume and the incremental cost of approximately $6 mil
+-0.008	BI_THAY	We estimate the revenue impact of these storms for the full year will be approximately $20 million, approximately $15 million in the third q
++0.007	BI_THAY	These investments, along with their focus on growing in key markets is yielding results and they experience strong double-digit growth in bo
+# van ban 2
+-0.007	BI_THAY	This is our third consecutive quarter of positive comp sales growth and second consecutive quarter of positive comp guest count growth
++0.007	BI_THAY	Now, back to you, Mike
+-0.006	BI_THAY	We think we have a good opportunity to get after it
+-0.006	       	So we're excited about the category
+-0.006	       	market

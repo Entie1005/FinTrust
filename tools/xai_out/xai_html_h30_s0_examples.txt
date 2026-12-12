@@ -1,0 +1,18 @@
+# van ban 0
++0.060	       	Good morning, everyone
++0.052	       	Chart 9 provides our updated outlook for the year
++0.049	       	Chart 7 shows the cash returned to stockholders through the third quarter
++0.048	       	And we returned about $3.1 billion in cash to stockholders, or 72% of free cash flow, fairly evenly divided between dividends and share repu
++0.048	       	After deducting year-to-date capital expenditures from cash from operations, our free cash flow is almost $4.3 billion through the first thr
+# van ban 1
++0.152	BI_THAY	Thank you, Keith and good morning, everyone
++0.143	BI_THAY	Milgard's strong growth was due to favorable pricing, increased volume and a favorable mix shift toward our premium window and door products
++0.142	BI_THAY	Window business which grew 12% in the quarter
++0.140	BI_THAY	Segment profitability declined in the third quarter by $1 million, driven by reduced volume and the incremental cost of approximately $6 mil
++0.140	       	And we mentioned at our second quarter call, related to the anti-dumping duties and countervailing tariffs on imported Chinese plywood and t
+# van ban 2
+-0.092	       	business
+-0.087	BI_THAY	Let me provide more insight into our Q3 performance and then I'll talk about how we're preparing for 2018. During Q3, we grew comp sales 4.1
+-0.086	BI_THAY	Importantly, our comp sales growth was supported by positive guest count growth
+-0.086	BI_THAY	For us, the key will be to execute at a really high level across a number of initiatives and we're investing a lot of time and effort right 
+-0.086	BI_THAY	This is our third consecutive quarter of positive comp sales growth and second consecutive quarter of positive comp guest count growth

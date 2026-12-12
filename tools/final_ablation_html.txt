@@ -1,0 +1,21 @@
+Gia den ngay: 2018-03-19
+Dong bi thay tren 17393 dong test: 97 luat goc 10766 (61.9%) | 80 luat sach 8915 (51.3%)
+    encoder: 64/655 cau moi
+  [html] 3d seed 0: Consis Neg goc 0.177 | Neg sach 0.186 | doan tang 0.44 (113s)
+  [html] 3d seed 1: Consis Neg goc 0.195 | Neg sach 0.186 | doan tang 0.50 (169s)
+  [html] 3d seed 2: Consis Neg goc 0.062 | Neg sach 0.044 | doan tang 0.33 (208s)
+
+[HTML] ky han 3 ngay (3 seed)
+bo Negation                   Consis    ACC (nhan dao)           MCC
+97 luat goc             0.145+-0.059      0.451+-0.014 -0.036+-0.024
+80 luat sach            0.139+-0.067      0.440+-0.015 -0.064+-0.012
+Chenh Consis (sach - goc): -0.006 +- 0.011 | ACC orig 0.540+-0.013 | ti le van ban dao du doan o CA HAI bo: 0.136
+  [html] 30d seed 0: Consis Neg goc 0.142 | Neg sach 0.133 | doan tang 0.79 (32s)
+  [html] 30d seed 1: Consis Neg goc 0.044 | Neg sach 0.053 | doan tang 0.37 (72s)
+  [html] 30d seed 2: Consis Neg goc 0.106 | Neg sach 0.106 | doan tang 0.72 (105s)
+
+[HTML] ky han 30 ngay (3 seed)
+bo Negation                   Consis    ACC (nhan dao)           MCC
+97 luat goc             0.097+-0.040      0.416+-0.052 -0.144+-0.064
+80 luat sach            0.097+-0.033      0.422+-0.051 -0.131+-0.053
+Chenh Consis (sach - goc): +0.000 +- 0.007 | ACC orig 0.593+-0.040 | ti le van ban dao du doan o CA HAI bo: 0.094

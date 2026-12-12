@@ -1,0 +1,62 @@
+Gia den ngay: 2018-03-19
+NASDAQ: 188 van ban, 84604 dong. Dong bi luat Negation thay: 97 luat goc 45101 (53.3%) | 80 luat sach 36090 (42.7%)
+  [xgb] 3d seed 0: ACC 0.463 | Consis neg 0.074 negc 0.053 sym 0.995 add 0.867 | doan tang 0.51
+  [xgb] 3d seed 1: ACC 0.441 | Consis neg 0.106 negc 0.069 sym 1.000 add 0.867 | doan tang 0.56
+  [xgb] 3d seed 2: ACC 0.468 | Consis neg 0.059 negc 0.037 sym 1.000 add 0.888 | doan tang 0.51
+  [xgb] 3d seed 3: ACC 0.436 | Consis neg 0.048 negc 0.037 sym 1.000 add 0.867 | doan tang 0.53
+  [xgb] 3d seed 4: ACC 0.457 | Consis neg 0.037 negc 0.048 sym 1.000 add 0.862 | doan tang 0.44
+  [xgb] 3d seed 5: ACC 0.436 | Consis neg 0.069 negc 0.043 sym 1.000 add 0.883 | doan tang 0.48
+  [xgb] 3d seed 6: ACC 0.489 | Consis neg 0.064 negc 0.059 sym 0.995 add 0.835 | doan tang 0.56
+  [xgb] 3d seed 7: ACC 0.436 | Consis neg 0.080 negc 0.048 sym 1.000 add 0.872 | doan tang 0.49
+  [xgb] 3d seed 8: ACC 0.420 | Consis neg 0.085 negc 0.048 sym 1.000 add 0.878 | doan tang 0.51
+  [xgb] 3d seed 9: ACC 0.468 | Consis neg 0.059 negc 0.064 sym 1.000 add 0.883 | doan tang 0.47
+
+[XGB] NASDAQ, ky han 3 ngay: 188 van ban, ti le tang 0.553, lop da so 0.553
+  ACC 0.452+-0.020 (hieu so voi lop da so -0.102) | MCC -0.099+-0.040
+  Consis: neg(97 luat) 0.068+-0.019 | neg(80 luat sach) 0.051+-0.010 | sym 0.999+-0.002 | add 0.870+-0.014
+
+  [xgb] 7d seed 0: ACC 0.537 | Consis neg 0.128 negc 0.043 sym 1.000 add 0.846 | doan tang 0.62
+  [xgb] 7d seed 1: ACC 0.521 | Consis neg 0.202 negc 0.138 sym 1.000 add 0.851 | doan tang 0.52
+  [xgb] 7d seed 2: ACC 0.543 | Consis neg 0.090 negc 0.069 sym 1.000 add 0.803 | doan tang 0.57
+  [xgb] 7d seed 3: ACC 0.484 | Consis neg 0.085 negc 0.059 sym 1.000 add 0.872 | doan tang 0.59
+  [xgb] 7d seed 4: ACC 0.527 | Consis neg 0.112 negc 0.074 sym 0.995 add 0.851 | doan tang 0.51
+  [xgb] 7d seed 5: ACC 0.532 | Consis neg 0.106 negc 0.090 sym 1.000 add 0.840 | doan tang 0.56
+  [xgb] 7d seed 6: ACC 0.559 | Consis neg 0.080 negc 0.053 sym 1.000 add 0.851 | doan tang 0.64
+  [xgb] 7d seed 7: ACC 0.585 | Consis neg 0.112 negc 0.074 sym 1.000 add 0.888 | doan tang 0.60
+  [xgb] 7d seed 8: ACC 0.559 | Consis neg 0.117 negc 0.090 sym 1.000 add 0.824 | doan tang 0.66
+  [xgb] 7d seed 9: ACC 0.574 | Consis neg 0.138 negc 0.069 sym 1.000 add 0.846 | doan tang 0.57
+
+[XGB] NASDAQ, ky han 7 ngay: 188 van ban, ti le tang 0.537, lop da so 0.537
+  ACC 0.542+-0.028 (hieu so voi lop da so +0.005) | MCC 0.074+-0.054
+  Consis: neg(97 luat) 0.117+-0.033 | neg(80 luat sach) 0.076+-0.025 | sym 0.999+-0.002 | add 0.847+-0.022
+
+  [xgb] 15d seed 0: ACC 0.511 | Consis neg 0.059 negc 0.059 sym 1.000 add 0.862 | doan tang 0.52
+  [xgb] 15d seed 1: ACC 0.505 | Consis neg 0.074 negc 0.069 sym 1.000 add 0.809 | doan tang 0.48
+  [xgb] 15d seed 2: ACC 0.505 | Consis neg 0.069 negc 0.074 sym 1.000 add 0.835 | doan tang 0.38
+  [xgb] 15d seed 3: ACC 0.516 | Consis neg 0.074 negc 0.080 sym 1.000 add 0.793 | doan tang 0.52
+  [xgb] 15d seed 4: ACC 0.468 | Consis neg 0.043 negc 0.043 sym 1.000 add 0.851 | doan tang 0.42
+  [xgb] 15d seed 5: ACC 0.489 | Consis neg 0.074 negc 0.101 sym 1.000 add 0.824 | doan tang 0.51
+  [xgb] 15d seed 6: ACC 0.521 | Consis neg 0.080 negc 0.069 sym 1.000 add 0.824 | doan tang 0.47
+  [xgb] 15d seed 7: ACC 0.516 | Consis neg 0.074 negc 0.074 sym 1.000 add 0.846 | doan tang 0.48
+  [xgb] 15d seed 8: ACC 0.505 | Consis neg 0.064 negc 0.059 sym 1.000 add 0.840 | doan tang 0.54
+  [xgb] 15d seed 9: ACC 0.511 | Consis neg 0.096 negc 0.096 sym 1.000 add 0.809 | doan tang 0.53
+
+[XGB] NASDAQ, ky han 15 ngay: 188 van ban, ti le tang 0.580, lop da so 0.580
+  ACC 0.505+-0.015 (hieu so voi lop da so -0.075) | MCC 0.015+-0.028
+  Consis: neg(97 luat) 0.071+-0.013 | neg(80 luat sach) 0.072+-0.017 | sym 1.000+-0.000 | add 0.829+-0.021
+
+  [xgb] 30d seed 0: ACC 0.617 | Consis neg 0.021 negc 0.027 sym 1.000 add 0.968 | doan tang 0.93
+  [xgb] 30d seed 1: ACC 0.574 | Consis neg 0.059 negc 0.043 sym 1.000 add 0.920 | doan tang 0.88
+  [xgb] 30d seed 2: ACC 0.601 | Consis neg 0.074 negc 0.059 sym 1.000 add 0.920 | doan tang 0.89
+  [xgb] 30d seed 3: ACC 0.628 | Consis neg 0.032 negc 0.021 sym 1.000 add 0.915 | doan tang 0.86
+  [xgb] 30d seed 4: ACC 0.612 | Consis neg 0.059 negc 0.043 sym 1.000 add 0.910 | doan tang 0.84
+  [xgb] 30d seed 5: ACC 0.617 | Consis neg 0.021 negc 0.016 sym 1.000 add 0.941 | doan tang 0.93
+  [xgb] 30d seed 6: ACC 0.633 | Consis neg 0.048 negc 0.053 sym 1.000 add 0.931 | doan tang 0.88
+  [xgb] 30d seed 7: ACC 0.644 | Consis neg 0.037 negc 0.037 sym 1.000 add 0.904 | doan tang 0.90
+  [xgb] 30d seed 8: ACC 0.617 | Consis neg 0.053 negc 0.059 sym 1.000 add 0.899 | doan tang 0.82
+  [xgb] 30d seed 9: ACC 0.633 | Consis neg 0.048 negc 0.032 sym 1.000 add 0.936 | doan tang 0.84
+
+[XGB] NASDAQ, ky han 30 ngay: 188 van ban, ti le tang 0.585, lop da so 0.585
+  ACC 0.618+-0.018 (hieu so voi lop da so +0.032) | MCC 0.167+-0.059
+  Consis: neg(97 luat) 0.045+-0.016 | neg(80 luat sach) 0.039+-0.014 | sym 1.000+-0.000 | add 0.924+-0.019
+

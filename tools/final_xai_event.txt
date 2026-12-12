@@ -1,0 +1,10 @@
+Gia den ngay: 2018-03-19
+  [Event] bo rut su kien: spacy
+
+[EVENT-OCCLUSION] ky han 3 ngay, seed 0, 40 van ban (bo tung cau, do doi logit)
+  |anh huong| TB cua cau BI luat Negation thay: 0.0212 | cau khac: 0.0191 | ti so 1.11
+  Cau quan trong nhat nam trong nhom bi thay: 65.0% so van ban (neu ngau nhien ~ 64.2%) | 40 van ban co ca hai nhom cau
+
+[EVENT-OCCLUSION] ky han 30 ngay, seed 0, 40 van ban (bo tung cau, do doi logit)
+  |anh huong| TB cua cau BI luat Negation thay: 0.0178 | cau khac: 0.0164 | ti so 1.09
+  Cau quan trong nhat nam trong nhom bi thay: 67.5% so van ban (neu ngau nhien ~ 64.2%) | 40 van ban co ca hai nhom cau

@@ -1,0 +1,9 @@
+Gia den ngay: 2018-03-19
+
+[HTML-OCCLUSION] ky han 3 ngay, seed 0, 40 van ban (bo tung cau, do doi logit)
+  |anh huong| TB cua cau BI luat Negation thay: 0.0390 | cau khac: 0.0366 | ti so 1.06
+  Cau quan trong nhat nam trong nhom bi thay: 60.0% so van ban (neu ngau nhien ~ 64.2%) | 40 van ban co ca hai nhom cau
+
+[HTML-OCCLUSION] ky han 30 ngay, seed 0, 40 van ban (bo tung cau, do doi logit)
+  |anh huong| TB cua cau BI luat Negation thay: 0.0382 | cau khac: 0.0364 | ti so 1.05
+  Cau quan trong nhat nam trong nhom bi thay: 65.0% so van ban (neu ngau nhien ~ 64.2%) | 40 van ban co ca hai nhom cau

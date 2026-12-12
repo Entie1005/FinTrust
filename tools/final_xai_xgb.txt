@@ -1,0 +1,129 @@
+Gia den ngay: 2018-03-19
+
+[XGB-SHAP] ky han 3 ngay, seed 0: 5000 dac trung TF-IDF, 113 van ban test
+Top 20 tu theo muc anh huong trung binh |SHAP| (dau: >0 day du doan 'tang', <0 day 'giam'):
+   hi                 |SHAP|=0.2888  trung binh co dau=+0.2888
+   earlier            |SHAP|=0.2316  trung binh co dau=-0.1680
+   performance        |SHAP|=0.2160  trung binh co dau=+0.0149
+   portfolio          |SHAP|=0.1721  trung binh co dau=-0.1344
+   order              |SHAP|=0.1631  trung binh co dau=+0.1516
+   calls              |SHAP|=0.1549  trung binh co dau=+0.1536
+   class              |SHAP|=0.1300  trung binh co dau=-0.1259
+   changing           |SHAP|=0.1170  trung binh co dau=+0.1170
+   various            |SHAP|=0.1072  trung binh co dau=+0.1061
+   let                |SHAP|=0.0983  trung binh co dau=-0.0117
+   impact             |SHAP|=0.0950  trung binh co dau=-0.0135
+   environment        |SHAP|=0.0910  trung binh co dau=+0.0020
+   key                |SHAP|=0.0907  trung binh co dau=-0.0376
+   exposure           |SHAP|=0.0871  trung binh co dau=+0.0871
+   questions          |SHAP|=0.0853  trung binh co dau=-0.0414
+   people             |SHAP|=0.0769  trung binh co dau=+0.0759
+   approach           |SHAP|=0.0752  trung binh co dau=+0.0047
+   700                |SHAP|=0.0751  trung binh co dau=-0.0748
+   remain             |SHAP|=0.0741  trung binh co dau=-0.0180
+   grown              |SHAP|=0.0726  trung binh co dau=+0.0719
+Tu cua 97 luat goc: 64/5000 dac trung co mat trong TF-IDF; chiem 5.9% tong |SHAP| (neu phan bo deu se la 1.3%); xep hang trung binh 404/5000
+Tu cua 80 luat sach: 51/5000 dac trung co mat trong TF-IDF; chiem 4.9% tong |SHAP| (neu phan bo deu se la 1.0%); xep hang trung binh 400/5000
+bo     |doi margin| TB   ti le doi du doantu dong gop nhieu nhat vao dich chuyen (|dSHAP| TB)
+add              0.522               0.363   performance(0.145), earlier(0.098), portfolio(0.088), let(0.072), hi(0.072), impact(0.062)
+neg              0.163               0.097   loss(0.048), remain(0.045), good(0.045), start(0.023), sales(0.020), performance(0.020)
+negc             0.141               0.080   good(0.045), remain(0.045), start(0.024), performance(0.020), loss(0.019), continue(0.017)
+sym              0.002               0.009   base(0.001), thanks(0.000), order(0.000), share(0.000), earlier(0.000), question(0.000)
+tra              0.089               0.062   performance(0.017), earlier(0.012), impact(0.009), hi(0.006), included(0.006), quarter(0.006)
+Tuong quan (so dong bi thay, |doi margin| Negation) = +0.185
+
+[XGB-SHAP] ky han 7 ngay, seed 0: 5000 dac trung TF-IDF, 113 van ban test
+Top 20 tu theo muc anh huong trung binh |SHAP| (dau: >0 day du doan 'tang', <0 day 'giam'):
+   various            |SHAP|=0.1641  trung binh co dau=+0.1597
+   hi                 |SHAP|=0.1603  trung binh co dau=+0.1603
+   insights           |SHAP|=0.1550  trung binh co dau=+0.1550
+   extremely          |SHAP|=0.1221  trung binh co dau=+0.1185
+   environment        |SHAP|=0.1198  trung binh co dau=+0.0127
+   expand             |SHAP|=0.0876  trung binh co dau=+0.0815
+   saying             |SHAP|=0.0805  trung binh co dau=+0.0777
+   party              |SHAP|=0.0802  trung binh co dau=-0.0802
+   lower              |SHAP|=0.0748  trung binh co dau=+0.0173
+   areas              |SHAP|=0.0684  trung binh co dau=-0.0558
+   incurred           |SHAP|=0.0681  trung binh co dau=-0.0681
+   segment            |SHAP|=0.0679  trung binh co dau=+0.0494
+   project            |SHAP|=0.0643  trung binh co dau=-0.0641
+   clinical           |SHAP|=0.0591  trung binh co dau=+0.0590
+   change             |SHAP|=0.0538  trung binh co dau=+0.0056
+   yield              |SHAP|=0.0492  trung binh co dau=+0.0489
+   happen             |SHAP|=0.0479  trung binh co dau=-0.0453
+   number             |SHAP|=0.0479  trung binh co dau=-0.0181
+   trailing           |SHAP|=0.0474  trung binh co dau=-0.0474
+   offering           |SHAP|=0.0468  trung binh co dau=+0.0449
+Tu cua 97 luat goc: 64/5000 dac trung co mat trong TF-IDF; chiem 5.6% tong |SHAP| (neu phan bo deu se la 1.3%); xep hang trung binh 175/5000
+Tu cua 80 luat sach: 51/5000 dac trung co mat trong TF-IDF; chiem 3.4% tong |SHAP| (neu phan bo deu se la 1.0%); xep hang trung binh 179/5000
+bo     |doi margin| TB   ti le doi du doantu dong gop nhieu nhat vao dich chuyen (|dSHAP| TB)
+add              0.256               0.150   environment(0.062), lower(0.046), areas(0.041), number(0.035), expand(0.035), quarter(0.032)
+neg              0.081               0.071   loss(0.036), change(0.027), critical(0.017), creating(0.015), targets(0.015), profit(0.009)
+negc             0.049               0.044   loss(0.013), profit(0.010), size(0.009), growth(0.007), critical(0.007), creating(0.006)
+sym              0.001               0.000   talked(0.000), track(0.000), portfolio(0.000), yields(0.000), yielding(0.000), yield(0.000)
+tra              0.033               0.018   environment(0.004), look(0.003), lower(0.003), number(0.003), clear(0.002), profit(0.002)
+Tuong quan (so dong bi thay, |doi margin| Negation) = -0.019
+
+[XGB-SHAP] ky han 15 ngay, seed 0: 5000 dac trung TF-IDF, 113 van ban test
+Top 20 tu theo muc anh huong trung binh |SHAP| (dau: >0 day du doan 'tang', <0 day 'giam'):
+   community          |SHAP|=0.3261  trung binh co dau=-0.3255
+   adopted            |SHAP|=0.1785  trung binh co dau=+0.1785
+   piece              |SHAP|=0.1073  trung binh co dau=-0.1054
+   costs              |SHAP|=0.0911  trung binh co dau=-0.0014
+   transportation     |SHAP|=0.0882  trung binh co dau=-0.0882
+   reflected          |SHAP|=0.0805  trung binh co dau=+0.0797
+   leaders            |SHAP|=0.0771  trung binh co dau=+0.0765
+   great              |SHAP|=0.0763  trung binh co dau=-0.0355
+   control            |SHAP|=0.0754  trung binh co dau=-0.0700
+   segment            |SHAP|=0.0727  trung binh co dau=+0.0528
+   89                 |SHAP|=0.0722  trung binh co dau=+0.0722
+   measures           |SHAP|=0.0666  trung binh co dau=-0.0664
+   finally            |SHAP|=0.0636  trung binh co dau=+0.0587
+   guide              |SHAP|=0.0624  trung binh co dau=-0.0623
+   fact               |SHAP|=0.0579  trung binh co dau=-0.0230
+   korea              |SHAP|=0.0534  trung binh co dau=+0.0533
+   73                 |SHAP|=0.0510  trung binh co dau=+0.0507
+   depreciation       |SHAP|=0.0502  trung binh co dau=-0.0502
+   return             |SHAP|=0.0498  trung binh co dau=+0.0431
+   programs           |SHAP|=0.0491  trung binh co dau=-0.0364
+Tu cua 97 luat goc: 64/5000 dac trung co mat trong TF-IDF; chiem 4.1% tong |SHAP| (neu phan bo deu se la 1.3%); xep hang trung binh 164/5000
+Tu cua 80 luat sach: 51/5000 dac trung co mat trong TF-IDF; chiem 3.6% tong |SHAP| (neu phan bo deu se la 1.0%); xep hang trung binh 162/5000
+bo     |doi margin| TB   ti le doi du doantu dong gop nhieu nhat vao dich chuyen (|dSHAP| TB)
+add              0.247               0.195   costs(0.049), great(0.042), segment(0.038), community(0.035), fact(0.033), really(0.031)
+neg              0.053               0.035   growth(0.014), expense(0.009), reflected(0.008), good(0.008), believe(0.005), decline(0.005)
+negc             0.049               0.044   growth(0.016), expense(0.009), reflected(0.008), good(0.008), decline(0.006), believe(0.005)
+sym              0.002               0.000   measures(0.001), operator(0.001), morning(0.000), programs(0.000), question(0.000), community(0.000)
+tra              0.028               0.027   great(0.003), experience(0.003), segment(0.003), quarter(0.002), 60(0.002), example(0.002)
+Tuong quan (so dong bi thay, |doi margin| Negation) = +0.220
+
+[XGB-SHAP] ky han 30 ngay, seed 0: 5000 dac trung TF-IDF, 113 van ban test
+Top 20 tu theo muc anh huong trung binh |SHAP| (dau: >0 day du doan 'tang', <0 day 'giam'):
+   targeting          |SHAP|=0.0998  trung binh co dau=+0.0995
+   included           |SHAP|=0.0866  trung binh co dau=-0.0055
+   leaders            |SHAP|=0.0785  trung binh co dau=+0.0779
+   really             |SHAP|=0.0770  trung binh co dau=-0.0026
+   comps              |SHAP|=0.0767  trung binh co dau=-0.0764
+   globe              |SHAP|=0.0690  trung binh co dau=+0.0690
+   existing           |SHAP|=0.0688  trung binh co dau=-0.0622
+   competition        |SHAP|=0.0661  trung binh co dau=+0.0656
+   potential          |SHAP|=0.0643  trung binh co dau=+0.0047
+   question           |SHAP|=0.0637  trung binh co dau=+0.0181
+   trend              |SHAP|=0.0542  trung binh co dau=-0.0499
+   starts             |SHAP|=0.0528  trung binh co dau=-0.0524
+   officer            |SHAP|=0.0501  trung binh co dau=-0.0495
+   stronger           |SHAP|=0.0478  trung binh co dau=-0.0385
+   2016               |SHAP|=0.0476  trung binh co dau=-0.0335
+   north              |SHAP|=0.0468  trung binh co dau=-0.0420
+   engineering        |SHAP|=0.0467  trung binh co dau=-0.0465
+   performance        |SHAP|=0.0450  trung binh co dau=+0.0153
+   adjustment         |SHAP|=0.0441  trung binh co dau=+0.0435
+   hot                |SHAP|=0.0420  trung binh co dau=-0.0420
+Tu cua 97 luat goc: 64/5000 dac trung co mat trong TF-IDF; chiem 6.2% tong |SHAP| (neu phan bo deu se la 1.3%); xep hang trung binh 284/5000
+Tu cua 80 luat sach: 51/5000 dac trung co mat trong TF-IDF; chiem 4.3% tong |SHAP| (neu phan bo deu se la 1.0%); xep hang trung binh 295/5000
+bo     |doi margin| TB   ti le doi du doantu dong gop nhieu nhat vao dich chuyen (|dSHAP| TB)
+add              0.292               0.071   really(0.053), included(0.052), potential(0.044), question(0.042), thing(0.037), stronger(0.032)
+neg              0.092               0.035   buy(0.025), smaller(0.021), board(0.019), believe(0.015), growth(0.015), grew(0.009)
+negc             0.088               0.027   smaller(0.022), growth(0.016), believe(0.015), grew(0.012), provided(0.010), sequentially(0.010)
+sym              0.001               0.000   thanks(0.000), seasonal(0.000), 170(0.000), expansion(0.000), cash(0.000), 31(0.000)
+tra              0.049               0.018   stronger(0.004), question(0.004), haven(0.004), thing(0.003), going(0.003), think(0.003)
+Tuong quan (so dong bi thay, |doi margin| Negation) = +0.205

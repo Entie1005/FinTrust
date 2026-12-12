@@ -1,0 +1,16 @@
+Gia den ngay: 2018-03-19
+
+==============================================================================
+MDRM | ky han 30 ngay | train 337 (chua tang cuong), 3 seed
+  goc              ACC 0.590+-0.042 MCC 0.047+-0.086 | Consis add 0.956 neg 0.018 negc 0.027 negB 0.018 sym 0.982 tra 0.867 | TB4 0.706 (652s)
+  +negc            ACC 0.558+-0.088 MCC -0.009+-0.059 | Consis add 0.976 neg 0.097 negc 0.097 negB 0.071 sym 0.976 tra 0.835 | TB4 0.721 (938s)
+  +sym+negc+add    ACC 0.510+-0.061 MCC 0.095+-0.057 | Consis add 0.953 neg 0.263 negc 0.271 negB 0.268 sym 0.959 tra 0.876 | TB4 0.763 (2368s)
+  +negA(giu-ra B)  ACC 0.558+-0.088 MCC -0.014+-0.020 | Consis add 0.973 neg 0.021 negc 0.015 negB 0.012 sym 0.982 tra 0.938 | TB4 0.729 (634s)
+
+==============================================================================
+TONG HOP (trung binh cac ky han) - TB4 = trung binh Consis add/neg/sym/tra (dinh nghia bai bao)
+[MDRM]  cau hinh            ACC     MCC    add    neg   negc   negB    sym    tra    TB4
+        goc               0.590   0.047  0.956  0.018  0.027  0.018  0.982  0.867  0.706
+        +negc             0.558  -0.009  0.976  0.097  0.097  0.071  0.976  0.835  0.721
+        +sym+negc+add     0.510   0.095  0.953  0.263  0.271  0.268  0.959  0.876  0.763
+        +negA(giu-ra B)   0.558  -0.014  0.973  0.021  0.015  0.012  0.982  0.938  0.729

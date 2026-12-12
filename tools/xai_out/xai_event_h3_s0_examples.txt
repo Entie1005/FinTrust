@@ -1,0 +1,18 @@
+# van ban 0
+-0.085	BI_THAY	We're pleased with our performance in the quarter
++0.078	BI_THAY	As a result, we expect our segment operating margin will increase to around 10.3%
+-0.075	BI_THAY	Based on our expected 2017 cash from operations of $6.2 billion, we now expect to generate more than $16 billion over the 2017 to 2019 timef
++0.074	BI_THAY	In addition, and as expected, we had a very strong quarter of capturing new business, achieving a record backlog level of $104 billion
+-0.072	BI_THAY	In fact, if you take a look at the F-35 growth in the quarter, it's up 20% over the third quarter of last year
+# van ban 1
+-0.124	BI_THAY	You know, we've talked about our long-term view on cabinets to be in that 5% to 7% growth range and the 13% to 15% margin
++0.111	BI_THAY	We believe this segment will be the quickest to recover from the hurricanes as we are experiencing strong orders for our primers and interio
+-0.091	BI_THAY	So we expect to continue to march towards that 5% to 7% growth and 13% to 15% margin that we called out on our Investor Day
+-0.071	BI_THAY	International sales increased 4% in local currency, as each of our international Plumbing businesses continue to drive growth
++0.070	BI_THAY	So we're going to start that program with one of the large retailers and as expect you know, we were largely expect to set that in September
+# van ban 2
++0.102	BI_THAY	Let me provide more insight into our Q3 performance and then I'll talk about how we're preparing for 2018. During Q3, we grew comp sales 4.1
+-0.093	BI_THAY	We're particularly pleased with this performance because we had to overcome the headwinds of a sluggish overall IEO market that currently of
+-0.051	       	We've created dedicated Project Management Offices at both the national and regional levels to ensure we anticipate resource bottlenecks and
+-0.050	       	And so when you look at all of it on a blended basis, we think that this is a balanced plan
++0.048	BI_THAY	I appreciate the opportunity to join the call today and update everyone on the state of our U.S

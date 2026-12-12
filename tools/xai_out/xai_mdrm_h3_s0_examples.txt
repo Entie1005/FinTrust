@@ -1,0 +1,18 @@
+# van ban 0
+-0.030	BI_THAY	On chart 6, we'll compare our cash from operations this quarter versus our results from 2016. We generated nearly $1.8 billion of cash in th
++0.027	BI_THAY	We are increasing our outlook for sales, operating profit, earnings per share and cash from operations, reflecting our growing confidence as
+-0.026	BI_THAY	EPS from continuing operations of $3.24 was lower than last year's amount
++0.024	BI_THAY	Turning to chart 5, we'll discuss our earnings per share in the quarter
+-0.019	BI_THAY	We're pleased with our performance in the quarter
+# van ban 1
+-0.017	BI_THAY	Segment profitability in the quarter increased $33 million over the prior year, driven by the lapping of last year’s warranty expense, favor
+-0.015	BI_THAY	Window business which grew 12% in the quarter
++0.015	BI_THAY	And with that, I'll turn – now turn the call back over to Keith
+-0.014	BI_THAY	Segment profitability declined in the third quarter by $1 million, driven by reduced volume and the incremental cost of approximately $6 mil
++0.014	BI_THAY	Working capital as a percent of sales increased 140 basis points versus prior year to 14.3% principally due to higher inventory to support o
+# van ban 2
++0.019	       	and it's growing mid-to-high-single digits as a category
+-0.014	       	It's a $30 billion business in the U.S
+-0.012	       	So we're excited about the category
+-0.012	       	Well, I think we're excited about coffee, in part, because it's a huge category
++0.008	BI_THAY	It's high margin and we're under-penetrated there
